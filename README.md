@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1096-brace-expansion-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -324,4 +325,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/3934-smallest-unique-subarray) |
+## Depth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
