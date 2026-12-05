@@ -1,0 +1,23 @@
+class Solution {
+    public String resultingString(String s) {
+        StringBuilder stack = new StringBuilder(s.length());
+
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            int len = stack.length();
+
+            if (len > 0) {
+                char top = stack.charAt(len - 1);
+                int diff = Math.abs(top - c);
+                if (diff == 1 || diff == 25) {
+                    stack.deleteCharAt(len - 1);
+                    continue;
+                }
+            }
+
+            stack.append(c);
+        }
+
+        return stack.toString();
+    }
+}
