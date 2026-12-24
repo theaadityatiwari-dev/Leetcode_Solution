@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0013-roman-to-integer) |
 | [0258-add-digits](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0368-largest-divisible-subset) |
 | [0486-predict-the-winner](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0486-predict-the-winner) |
 | [1352-product-of-the-last-k-numbers](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1352-product-of-the-last-k-numbers) |
@@ -420,4 +421,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1202-smallest-string-with-swaps) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
