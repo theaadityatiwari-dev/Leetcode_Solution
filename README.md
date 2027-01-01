@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0278-first-bad-version) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1201-ugly-number-iii](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -472,4 +473,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/theaadityatiwari-dev/Leetcode_Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
